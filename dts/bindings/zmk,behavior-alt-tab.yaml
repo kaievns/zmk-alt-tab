@@ -1,0 +1,18 @@
+description: |
+  Alt-Tab window switcher behavior. Holds a modifier on first press,
+  taps a key on each press, and releases the modifier when the
+  containing layer deactivates.
+
+compatible: "zmk,behavior-alt-tab"
+
+include: two_param.yaml
+
+properties:
+  hold-ms:
+    type: int
+    required: false
+    default: 0
+    description: |
+      Optional delay in milliseconds before tapping the key on first
+      press. Some window managers need a brief pause between the
+      modifier press and the first tab.

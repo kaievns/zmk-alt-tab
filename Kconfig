@@ -1,0 +1,7 @@
+config ZMK_BEHAVIOR_ALT_TAB
+    bool "Alt-Tab window switcher behavior"
+    default y if DT_HAS_ZMK_BEHAVIOR_ALT_TAB_ENABLED
+    depends on !ZMK_SPLIT || ZMK_SPLIT_ROLE_CENTRAL
+    help
+      Holds a modifier on first press, taps a key on each press,
+      and releases the modifier when the containing layer deactivates.
